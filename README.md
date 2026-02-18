@@ -12,7 +12,7 @@
 
 ## 🌐 Canlı Demo
 
-🔗 [Netlify üzerinden görüntüle](#) *(Netlify linkinizi buraya ekleyin)*
+🔗 [Netlify üzerinden görüntüle](#) *(______________)*
 
 ---
 
