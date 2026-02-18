@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Çumralılar Gıda - Doğadan kapınıza en taze haliyle. Yerel üreticiden sofranıza organik ve doğal ürünler."
+    />
+    <title>Çumralılar Gıda - Doğal ve Taze Ürünler</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <!-- Fonts End -->
+    <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <!-- Stylesheets - Mobile First -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="./md.css"
+      media="(min-width: 768px) and (max-width: 1023.98px)"
+    />
+    <link rel="stylesheet" href="./lg.css" media="(min-width:1024px)" />
+  </head>
+  <body>
+    <!-- Header Navigation -->
+    <header>
+      <nav class="nav_bar">
+        <!-- Mobile Menu Toggle -->
+        <input type="checkbox" id="menu-control" class="menu-checkbox" />
+        <label for="menu-control" class="hamburger" aria-label="Toggle menu">
+          <img src="./assets/hamburger-menu.svg" alt="Menu" />
+        </label>
+
+        <!-- Logo -->
+        <a href="./index.html" aria-label="Çumralılar Gıda Ana Sayfa">
+          <img
+            class="logo"
+            src="./assets/cumralilergida.svg"
+            alt="Çumralılar Gıda Logo"
+          />
+        </a>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+          <li><a href="#home">Anasayfa</a></li>
+          <li><a href="#about">Hakkımızda</a></li>
+          <li><a href="./product.html">Ürünlerimiz</a></li>
+          <li><a href="#store">Mağazamız</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+
+        <!-- Desktop Search -->
+        <div class="search-wrapper">
+          <input
+            type="text"
+            placeholder="Ürün Ara..."
+            class="search-input"
+            aria-label="Ürün arama"
+          />
+          <button class="search-btn" aria-label="Ara"></button>
+          <img src="./assets/search-bar.svg" alt="Arama" />
+        </div>
+
+        <!-- Navigation Icons -->
+        <div class="nav_bar_icon">
+          <a href="#" aria-label="Arama">
+            <img
+              src="./assets/search.svg"
+              alt="Ara"
+              width="24"
+              height="24"
+              class="search-icon"
+            />
+          </a>
+          <a href="#product" aria-label="Alışveriş Sepeti">
+            <img src="./assets/basket.svg" alt="Sepet" width="24" height="24" />
+          </a>
+        </div>
+      </nav>
+    </header>
+    <!-- Header Navigation End-->
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="hero-caption">
+          <h1>Doğadan Kapınıza, En Taze Haliyle.</h1>
+          <p>
+            Toprağın en saf hali, mutfağınızın en taze misafiri.<br />
+            Yerel üreticiden sofranıza uzanan bu lezzet köprüsünde, doğallık ve
+            güven<br />
+            her zaman önceliğimiz.
+          </p>
+          <div class="hero-search-container">
+            <div class="search-icon-box">
+              <img src="./assets/search-bar.svg" alt="Ara" />
+            </div>
+            <input
+              type="text"
+              placeholder="Zeytinyağı, peynir veya yöresel ürünler ara..."
+              class="hero-search-input"
+              aria-label="Ürün arama"
+            />
+            <button class="hero-search-btn">Ara</button>
+          </div>
+        </div>
+      </section>
+      <!-- Hero Section End -->
+
+      <!-- Products Section -->
+      <section id="product" class="section-soft">
+        <div class="product-begin">
+          <h2>Öne Çıkan Ürünlerimiz</h2>
+          <span>Birbirinden güzel lezzetlerimize buradan ulaşabilirsiniz.</span>
+          <div class="nav-arrows">
+            <button
+              class="arrow-btn"
+              onclick="scrollProducts('left')"
+              aria-label="Önceki ürünler"
+            >
+              ‹
+            </button>
+            <button
+              class="arrow-btn"
+              onclick="scrollProducts('right')"
+              aria-label="Sonraki ürünler"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+
+        <div class="products-container" id="productsContainer">
+          <div class="products-grid" id="productsGrid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/kashar-cheese.avif"
+                  alt="Orijinal Kaşar Peyniri"
+                  loading="lazy"
+                />
+                <span class="badge">En Çok Satan</span>
+              </div>
+              <div class="product-info">
+                <div class="product-category category-organic">Taptaze</div>
+                <h3 class="product-name">Orijinal Kaşar Peyniri</h3>
+                <p class="product-price">₺30 / 100g</p>
+              </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/tulum-cheese.avif"
+                  alt="Konya Tulum Peyniri"
+                  loading="lazy"
+                />
+                <span class="badge">Yeni Geldi</span>
+              </div>
+              <div class="product-info">
+                <div class="product-category category-bestseller">Yerel</div>
+                <h3 class="product-name">Konya Tulum Peyniri</h3>
+                <p class="product-price">₺15 / 100g</p>
+              </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/moldy-cheese.avif"
+                  alt="Yeşil Küflü Peynir"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-info">
+                <div class="product-category category-local">Organik</div>
+                <h3 class="product-name">Yeşil (Küflü) Peynir</h3>
+                <p class="product-price">₺80 / paket</p>
+              </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/honey.avif"
+                  alt="Yayla Çiçek Balı"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-info">
+                <div class="product-category category-handmade">
+                  Dağların Zirvesinden
+                </div>
+                <h3 class="product-name">Çiçek Balı</h3>
+                <p class="product-price">₺250 / kavanoz</p>
+              </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/black-olive.avif"
+                  alt="Doğal Siyah Zeytin"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-info">
+                <div class="product-category category-organic">
+                  Dalından Taptaze
+                </div>
+                <h3 class="product-name">Siyah Zeytin</h3>
+                <p class="product-price">₺20 / 100gr</p>
+              </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/green-olive.avif"
+                  alt="Doğal Yeşil Zeytin"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-info">
+                <div class="product-category category-bestseller">
+                  Dağların Zirvesinden
+                </div>
+                <h3 class="product-name">Yeşil Zeytin</h3>
+                <p class="product-price">₺14 / 100gr</p>
+              </div>
+            </div>
+            <!-- Product Card 7 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img
+                  src="./assets/tomato-paste.avif"
+                  alt="Cam kavanozda domates salçası"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-info">
+                <div class="product-category category-local">El Yapımı</div>
+                <h3 class="product-name">Domates Salçası</h3>
+                <p class="product-price">₺10 / 100gr</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product-more-btn">
+          <a href="./product.html" class="hero-search-btn"> Daha Fazla Ürün </a>
+        </div>
+      </section>
+      <!-- Products Section End -->
+
+      <!-- Our Store Section-->
+      <section id="store" class="section-muted">
+        <div class="store-image">
+          <!-- <img 
+          src="./assets/background-img.png"
+          alt="Çumralılar Gıda Mağaza Resmi"
+        />-->
+        </div>
+        <div class="store-container">
+          <div>
+            <div class="store_container_header">
+              <span>Mağazamıza Bakış</span>
+              <h3>DOĞADAN SOFRANIZA</h3>
+
+              <p>
+                50 yılı aşkın tecrübemizle, toprağın bereketini ve sütün en saf
+                halini sofralarınıza taşıyoruz. Yerel üreticilerimizle
+                kurduğumuz güçlü bağlar ve modern üretim tesislerimizle;
+                peynirden zeytine, baldan reçele kadar her ürünümüzde yüksek
+                kalite standartlarını garanti ediyoruz.
+              </p>
+            </div>
+            <ul>
+              <li><i></i>Katkısız ve Doğal</li>
+              <li><i></i>Geleneksel Metotlar</li>
+              <li><i></i>Hijyen Sertifikalı</li>
+              <li><i></i>Günlük, Taze Sevkiyat</li>
+            </ul>
+            <p class="blockquote">
+              “Doğaya saygılı, sürdürülebilir üretim anlayışımızla; kaliteli
+              hammaddeleri özenle seçiyor, hijyen ve verimlilik odaklı
+              yöntemlerle sofralarınıza güvenle ulaştırıyoruz.”
+            </p>
+            <div class="about-btn">
+              <a href="#">HAKKIMIZDA DAHA FAZLASI</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our Store Section End-->
+
+      <!-- News Section -->
+      <section id="about" class="news-section section-soft">
+        <h3>Hakkımızda Haberler</h3>
+        <div class="top-line"></div>
+        <span>Kalitemizi halkımıza anlatıyoruz.</span>
+
+        <div>
+          <h4>Lezzet Ödülü Aldık</h4>
+          <p>
+            Geleneksel üretim anlayışımız ve yüksek kalite standartlarımız
+            sayesinde bu yıl düzenlenen Yerel Lezzetler Fuarı’nda ödüle layık
+            görüldük.<br />
+            Doğal içerik ve hijyenik üretim prensiplerimizle fark yaratmaya
+            devam ediyoruz.
+          </p>
+          <span>12 Mart 2026</span>
+        </div>
+
+        <div>
+          <h4>Yeni Üretim Tesisimiz Hizmete Açıldı</h4>
+          <p>
+            Artan talebi karşılamak ve daha verimli üretim sağlamak amacıyla
+            modern ekipmanlarla donatılmış yeni tesisimizi faaliyete
+            geçirdik.<br />
+            Gıda güvenliği ve sürdürülebilirlik önceliğimiz olmaya devam ediyor.
+          </p>
+          <span>28 Şubat 2026</span>
+        </div>
+
+        <div>
+          <h4>Sosyal Sorumluluk Projemiz Başladı</h4>
+          <p>
+            Yerel üreticileri desteklemek ve topluma katkı sağlamak amacıyla
+            başlattığımız sosyal sorumluluk projesi kapsamında,<br />
+            bölgedeki küçük çiftçilerle iş birliğimizi güçlendiriyoruz.
+          </p>
+          <span>10 Şubat 2026</span>
+        </div>
+      </section>
+      <!-- News Section End -->
+
+      <!-- Contact Section -->
+      <section class="contact-section">
+        <div class="container">
+          <div class="contact-wrapper">
+            <div class="contact-info">
+              <h2>Bize Ulaşın</h2>
+              <p>Sorularınız için bizimle iletişime geçin.</p>
+            </div>
+
+            <form
+              class="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+            >
+              <div class="form-group">
+                <label for="name">Adınız Soyadınız</label>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Adınızı ve soyadınızı girin"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail Adresiniz</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Email adresinizi girin"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mesajınız</label>
+                <textarea
+                  id="message"
+                  rows="4"
+                  placeholder="İstek, dilek ve şikayetinizi yazabilirsiniz."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary">Gönder</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section End -->
+
+      <!-- FAQ Section -->
+      <section class="faq-section">
+        <div class="faq-container">
+          <h2>S.S.S</h2>
+          <span class="faq-text">Sıkça Sorulan Sorular</span>
+        </div>
+
+        <div>
+          <details open>
+            <summary>
+              <strong>Farklı şehirlere kargolama yapıyor musunuz?</strong>
+            </summary>
+            <p>
+              Evet, Türkiye'nin birçok şehrine kargo gönderimi yapıyoruz.
+              Ürünlerimiz tazeliğini koruyacak şekilde özel ambalajlanır ve
+              soğuk zincir kurallarına uygun olarak hazırlanarak güvenle
+              adresinize ulaştırılır.
+            </p>
+          </details>
+
+          <br />
+
+          <details>
+            <summary>
+              <strong>Ürünlerinizi günlük mü tedarik ediyorsunuz?</strong>
+            </summary>
+            <p>
+              Evet, satışa sunduğumuz şarküteri ürünleri günlük olarak
+              hazırlanır ve düzenli kalite kontrollerinden geçirilir. Amacımız
+              müşterilerimize her zaman en taze ürünleri sunmaktır.
+            </p>
+          </details>
+
+          <br />
+
+          <details>
+            <summary>
+              <strong
+                >Ürünlerinizin kalitesi ve tazeliği nasıl sağlanıyor?</strong
+              >
+            </summary>
+            <p>
+              Tüm ürünlerimiz günlük olarak temin edilir ve hijyen
+              standartlarına uygun koşullarda muhafaza edilir. Raflarımızda her
+              zaman taze, güvenilir ve kaliteli şarküteri ürünleri
+              bulunduruyoruz.
+            </p>
+          </details>
+
+          <br />
+
+          <details>
+            <summary>
+              <strong>Mağazanızda hangi ürün çeşitleri bulunmaktadır?</strong>
+            </summary>
+            <p>
+              Şarküteri reyonumuzda sucuk, salam, sosis, pastırma, peynir
+              çeşitleri, zeytin ve kahvaltılık ürünler başta olmak üzere geniş
+              bir ürün yelpazesi sunuyoruz. Ürün çeşitliliğimiz düzenli olarak
+              güncellenmektedir.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- FAQ Section End -->
+    </main>
+    <!-- Footer Section -->
+    <footer id="contact">
+      <div class="container">
+        <aside class="footer-container">
+          <div class="footer-section">
+            <div class="footer-info-card">
+              <div class="footer-logo">
+                <a href="./index.html" aria-label="Çumralılar Gıda Ana Sayfa">
+                  <img
+                    class="logo"
+                    src="./assets/cumralilergida.svg"
+                    alt="Çumralılar Gıda Logo"
+                  />
+                </a>
+                <div>
+                  <p>
+                    25 yılı aşkın tecrübemizle kaliteli ve güvenilir şarküteri
+                    ürünlerini özenle sunuyoruz. Üretimden tezgâha kadar tüm
+                    süreçlerde hijyen ve kalite standartlarını titizlikle
+                    uyguluyor, güvenilir tedarikçilerle çalışarak her ürünün
+                    tazeliğini ve lezzetini garanti altına alıyoruz.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="footer-col">
+              <h4>Alışveriş Şartları</h4>
+              <ul>
+                <li>
+                  <a
+                    href="./privacy-policy.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Gizlilik ve Güvenlik Politikası</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./distance-sales-agreement.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Mesafeli Satış Sözleşmesi</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./gdpr-policy.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >KVKK</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>İletişim</h4>
+              <address>
+                <p>
+                  <strong>Adres: </strong>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Aziziye,+Melike+Hatun+Çarşısı+2/I,+42030+Karatay/Konya"
+                    >Aziziye, Melike Hatun Çarşısı 2/I,
+                    <br />
+                    42030 Karatay/Konya</a
+                  >
+                </p>
+                <p>
+                  <strong>Telefon:</strong><br />
+                  <a href="tel:+905555555555">+90 (555) 555 55 55</a>
+                </p>
+                <p>
+                  <strong>Email:</strong>
+                  <a href="mailto:cumralilargida@gmail.com"
+                    >cumralilargida@gmail.com</a
+                  >
+                </p>
+              </address>
+            </div>
+          </div>
+        </aside>
+        <div class="copyright-area">
+          <div><span>©2026 Çumralılar Gıda- Her hakkı saklıdır.</span></div>
+          <div>
+            <img class="footer-img" src="./assets/visa.svg" alt="footer-icon" />
+            <img class="footer-img" src="./assets/amex.svg" alt="footer-icon" />
+            <img
+              class="footer-img"
+              src="./assets/paypal.svg"
+              alt="footer-icon"
+            />
+            <img
+              class="footer-img"
+              src="./assets/secure-pay.svg"
+              alt="footer-icon"
+            /><img
+              class="footer-img"
+              src="./assets/mastercard.svg"
+              alt="footer-icon"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- JavaScript -->
+
+    <script>
+      // Smooth scroll products left or right
+      function scrollProducts(direction) {
+        const container = document.getElementById("productsContainer");
+        const scrollAmount = 350;
+
+        if (direction === "left") {
+          container.scrollLeft -= scrollAmount;
+        } else {
+          container.scrollLeft += scrollAmount;
+        }
+      }
+
+      function myFunction() {
+        var x = document.getElementById("myLinks");
+        if (x.style.display === "block") {
+          x.style.display = "none";
+        } else {
+          x.style.display = "block";
+        }
+      }
+
+      // Touch-friendly product card interactions
+      if ("ontouchstart" in window) {
+        document.querySelectorAll(".product-card").forEach((card) => {
+          card.addEventListener("touchstart", function () {
+            this.style.transform = "translateY(-8px)";
+          });
+          card.addEventListener("touchend", function () {
+            setTimeout(() => {
+              this.style.transform = "";
+            }, 150);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
